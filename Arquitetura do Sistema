@@ -1,0 +1,9 @@
+NEUROGENESIS PLATAFORM
+├── Core Engine (Núcleo)
+├── Módulos Especializados
+│   ├── Genesis-Chat (Conversacional)
+│   ├── Genesis-Art (Geradora)
+│   ├── Genesis-Game (Jogos)
+│   ├── Genesis-Analytics (Analítica)
+│   ├── Genesis-Specialist (Especializada)
+└── Orchestrator (Coordenador)
